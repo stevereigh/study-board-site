@@ -1,15 +1,15 @@
 {
-  "generated": "2026-11-29T19:17:12.093524Z",
+  "generated": "2026-11-30T23:26:26.488180Z",
   "player": "DeputyBob",
   "week": {
-    "id": "2026-W48",
-    "label": "Study week 2026-11-23"
+    "id": "2026-W49",
+    "label": "Study week 2026-11-30"
   },
   "assignment": {
-    "chapter": "Position evaluation",
+    "chapter": "Candidate moves",
     "trigger": "foundational study",
     "why": "Foundational reading from a verified source, selected by prerequisites and study history; not a diagnosed weakness.",
-    "gist": "Read The Imbalances. Before diagram 1’s explanation, write the differences for both sides and propose each side’s plan. Compare with the author, then follow the continuation. Explain why e5 gives White space but also becomes Black’s target."
+    "gist": "Read the introductory candidate-selection prose. At two positions from a completed game, list serious moves for both sides before using analysis. Explain why each move deserves attention. Identify one omitted candidate or justify why the position has few serious choices."
   },
   "ratings": {
     "weeks": [
@@ -101,6 +101,10 @@
   "games": [],
   "archive": [
     {
+      "id": "2026-W49",
+      "label": "2026-W49"
+    },
+    {
       "id": "2026-W48",
       "label": "2026-W48"
     },
@@ -146,8 +150,8 @@
     }
   ],
   "activity": {
-    "weekId": "2026-W48",
-    "from": "2026-11-23T05:00:00Z",
-    "untilExclusive": "2026-11-29T19:17:12.093524Z"
+    "weekId": "2026-W49",
+    "from": "2026-11-30T05:00:00Z",
+    "untilExclusive": "2026-11-30T23:26:26.488180Z"
   }
 }
