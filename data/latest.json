@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-14T02:29:25.781196Z",
+  "generated": "2026-12-15T07:42:52.517456Z",
   "player": "DeputyBob",
   "week": {
-    "id": "2026-W50",
-    "label": "Study week 2026-12-07"
+    "id": "2026-W51",
+    "label": "Study week 2026-12-14"
   },
   "assignment": {
-    "chapter": "Blunder checking",
+    "chapter": "Development",
     "trigger": "foundational study",
     "why": "Foundational reading from a verified source, selected by prerequisites and study history; not a diagnosed weakness.",
-    "gist": "Read Blumenfeld’s rule. Revisit three completed-game decisions: select a move, pause, and check immediate mates and hanging material before revealing the continuation. Use a mental reset. Perform the same brief inspection on all three intended moves, including any changed choice."
+    "gist": "Read sections 7 and 7a. Review one opening capture from a completed game: compare the pawn gained, the useful moves spent, the center and the safety of the capturing piece. Explain why a central capture and a flank pawn hunt can have different strategic consequences."
   },
   "ratings": {
     "weeks": [
@@ -106,6 +106,10 @@
   "games": [],
   "archive": [
     {
+      "id": "2026-W51",
+      "label": "2026-W51"
+    },
+    {
       "id": "2026-W50",
       "label": "2026-W50"
     },
@@ -159,8 +163,8 @@
     }
   ],
   "activity": {
-    "weekId": "2026-W50",
-    "from": "2026-12-07T05:00:00Z",
-    "untilExclusive": "2026-12-14T02:29:25.781196Z"
+    "weekId": "2026-W51",
+    "from": "2026-12-14T05:00:00Z",
+    "untilExclusive": "2026-12-15T07:42:52.517456Z"
   }
 }
