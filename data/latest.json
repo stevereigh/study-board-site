@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-20T16:10:55.164325Z",
+  "generated": "2026-12-21T19:50:51.628942Z",
   "player": "DeputyBob",
   "week": {
-    "id": "2026-W51",
-    "label": "Study week 2026-12-14"
+    "id": "2026-W52",
+    "label": "Study week 2026-12-21"
   },
   "assignment": {
-    "chapter": "Development",
+    "chapter": "Mating patterns",
     "trigger": "foundational study",
     "why": "Foundational reading from a verified source, selected by prerequisites and study history; not a diagnosed weakness.",
-    "gist": "Read sections 7 and 7a. Review one opening capture from a completed game: compare the pawn gained, the useful moves spent, the center and the safety of the capturing piece. Explain why a central capture and a flank pawn hunt can have different strategic consequences."
+    "gist": "Read Nunn’s introduction, then solve exercises 1-6 in the private book (PDF 10). For every answer explain why no legal response saves the king, then check the matching entries on PDF 25. Explain all six mating arrangements after correction and record any initially missed mechanism."
   },
   "ratings": {
     "weeks": [
@@ -106,6 +106,10 @@
   "games": [],
   "archive": [
     {
+      "id": "2026-W52",
+      "label": "2026-W52"
+    },
+    {
       "id": "2026-W51",
       "label": "2026-W51"
     },
@@ -163,8 +167,8 @@
     }
   ],
   "activity": {
-    "weekId": "2026-W51",
-    "from": "2026-12-14T05:00:00Z",
-    "untilExclusive": "2026-12-20T16:10:55.164325Z"
+    "weekId": "2026-W52",
+    "from": "2026-12-21T05:00:00Z",
+    "untilExclusive": "2026-12-21T19:50:51.628942Z"
   }
 }
