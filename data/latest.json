@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T20:16:34.148416Z",
+  "generated": "2026-12-22T17:59:29.320353Z",
   "player": "DeputyBob",
   "week": {
     "id": "2026-W52",
@@ -169,6 +169,6 @@
   "activity": {
     "weekId": "2026-W52",
     "from": "2026-12-21T05:00:00Z",
-    "untilExclusive": "2026-12-21T20:16:34.148416Z"
+    "untilExclusive": "2026-12-22T17:59:29.320353Z"
   }
 }
