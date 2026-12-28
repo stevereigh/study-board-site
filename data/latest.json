@@ -1,16 +1,11 @@
 {
-  "generated": "2026-12-27T17:24:06.165246Z",
+  "generated": "2026-12-28T21:31:33.784816Z",
   "player": "DeputyBob",
   "week": {
-    "id": "2026-W52",
-    "label": "Study week 2026-12-21"
+    "id": "2026-W53",
+    "label": "Study week 2026-12-28"
   },
-  "assignment": {
-    "chapter": "Mating patterns",
-    "trigger": "foundational study",
-    "why": "Foundational reading from a verified source, selected by prerequisites and study history; not a diagnosed weakness.",
-    "gist": "Read Nunn’s introduction, then solve exercises 1-6 in the private book (PDF 10). For every answer explain why no legal response saves the king, then check the matching entries on PDF 25. Explain all six mating arrangements after correction and record any initially missed mechanism."
-  },
+  "assignment": null,
   "ratings": {
     "weeks": [
       "2026-09",
@@ -167,8 +162,8 @@
     }
   ],
   "activity": {
-    "weekId": "2026-W52",
-    "from": "2026-12-21T05:00:00Z",
-    "untilExclusive": "2026-12-27T17:24:06.165246Z"
+    "weekId": "2026-W53",
+    "from": "2026-12-28T05:00:00Z",
+    "untilExclusive": "2026-12-28T21:31:33.784816Z"
   }
 }
